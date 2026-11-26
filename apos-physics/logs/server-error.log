@@ -1,0 +1,32 @@
+﻿node.exe : [2026/11/18 17:14:26] terminated
+At D:\593\apos-physics\server-runner.ps1:58 char:5
++     & $nodePath server.mjs 1>> $logFile 2>> $errorLog
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026/11/18 17:14:26] terminated:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+node.exe : [2026/11/26 19:45:41] Insufficient Balance (request_id: 6c8e73ae-bdd7-4cf6-84b9-a10f35795dfa)
+At D:\593\apos-physics\server-runner.ps1:58 char:5
++     & $nodePath server.mjs 1>> $logFile 2>> $errorLog
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026/11/26 19:...9-a10f35795dfa):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+node.exe : [2026/11/26 19:45:51] Insufficient Balance (request_id: 77b04c4f-04bc-40c9-ab52-0260d97c9f09)
+At D:\593\apos-physics\server-runner.ps1:58 char:5
++     & $nodePath server.mjs 1>> $logFile 2>> $errorLog
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026/11/26 19:...2-0260d97c9f09):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+node.exe : [2026/11/26 19:47:06] Insufficient Balance (request_id: a75e80c8-9aeb-47d7-9710-1c7ff05acd3c)
+At D:\593\apos-physics\server-runner.ps1:58 char:5
++     & $nodePath server.mjs 1>> $logFile 2>> $errorLog
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026/11/26 19:...0-1c7ff05acd3c):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

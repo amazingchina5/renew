@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向高二物理教学的 APOS 学情闭环工作台">
+  <title>格物 APOS · 高二物理教学闭环</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div>
+          <strong>格物 APOS</strong>
+          <small>高二物理 · 学情工作台</small>
+        </div>
+      </div>
+
+      <div class="class-context">
+        <span class="context-label">当前班级</span>
+        <button class="class-switch" type="button" data-action="open-class-manager">
+          <span>
+            <strong id="sidebarClassName">高二（3）班</strong>
+            <small id="sidebarTerm">2026 秋季学期</small>
+          </span>
+          <span class="icon-slot" data-icon="chevron-down"></span>
+        </button>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" type="button" data-view="dashboard">
+          <span class="icon-slot" data-icon="layout-dashboard"></span>
+          <span>教学总览</span>
+        </button>
+        <button class="nav-item" type="button" data-view="exams">
+          <span class="icon-slot" data-icon="file-plus"></span>
+          <span>本轮命题</span>
+          <span class="nav-count" id="examNavCount">0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="grading">
+          <span class="icon-slot" data-icon="clipboard-check"></span>
+          <span>成绩录入</span>
+        </button>
+        <button class="nav-item" type="button" data-view="bank">
+          <span class="icon-slot" data-icon="database"></span>
+          <span>离线题库</span>
+        </button>
+        <button class="nav-item" type="button" data-view="profiles">
+          <span class="icon-slot" data-icon="users"></span>
+          <span>学生档案</span>
+        </button>
+        <button class="nav-item" type="button" data-view="reports">
+          <span class="icon-slot" data-icon="file-text"></span>
+          <span>期末报告</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-theory">
+        <span class="eyebrow">APOS 观察维度</span>
+        <div class="theory-row"><i data-stage-dot="A"></i><span>操作</span><small>Action</small></div>
+        <div class="theory-row"><i data-stage-dot="P"></i><span>过程</span><small>Process</small></div>
+        <div class="theory-row"><i data-stage-dot="O"></i><span>对象</span><small>Object</small></div>
+        <div class="theory-row"><i data-stage-dot="S"></i><span>图式</span><small>Schema</small></div>
+      </div>
+
+      <button class="sidebar-settings" type="button" data-action="open-settings">
+        <span class="icon-slot" data-icon="settings"></span>
+        <span>班级与数据设置</span>
+      </button>
+    </aside>
+    <div class="mobile-scrim" data-action="toggle-menu" aria-hidden="true"></div>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" type="button" data-action="toggle-menu" title="打开导航">
+            <span class="icon-slot" data-icon="menu"></span>
+          </button>
+          <div class="breadcrumb">
+            <span>高二物理</span>
+            <span class="icon-slot" data-icon="chevron-right"></span>
+            <strong id="pageCrumb">教学总览</strong>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="round-indicator" type="button" data-view="exams">
+            <span class="round-dot"></span>
+            <span>
+              <small>当前轮次</small>
+              <strong id="currentRoundLabel">第 3 轮 · 曲线运动</strong>
+            </span>
+            <span class="icon-slot" data-icon="chevron-down"></span>
+          </button>
+          <button class="icon-button" type="button" data-action="export-backup" title="导出完整数据备份">
+            <span class="icon-slot" data-icon="download"></span>
+          </button>
+          <button class="teacher-chip" type="button" data-action="open-settings" title="班级设置">
+            <span class="avatar" id="teacherAvatar">林</span>
+            <span id="teacherName">林老师</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content" id="appMain" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <div id="modalRoot"></div>
+
+  <script src="vendor/mammoth.browser.min.js"></script>
+  <script src="vendor/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
